@@ -1,20 +1,19 @@
-/* Jameel Noori Nastaliq v4 */
-/* font link */
-/* https://unpkg.com/browse/jameel-noori@1.1.0/fonts/jameel-noori-nastaleeq4.woff2 */
+/* Photex Decorative Nastaliq — Web Font Stylesheet */
 @font-face {
   font-family: "Photex-Decorative-Nastaliq";
-  src: url(https://cdn.jsdelivr.net/npm/photex-decorative-nastaliq/fonts/photex-decorative-nastaliq.woff2) format('woff2'),
-       url(https://unpkg.com/photex-decorative-nastaliq/fonts/photex-decorative-nastaliq.woff2) format('woff2');
-}
-  /* CSS Aplly */
-body {
-    font-family: "Photex-Decorative-Nastaliq";
-}
-.post-title {
-  font-family: "Photex-Decorative-Nastaliq";
+  src:
+       url('https://cdn.jsdelivr.net/npm/photex-decorative-nastaliq/fonts/photex-decorative-nastaliq.woff2') format('woff2'),
+       url('https://cdn.jsdelivr.net/gh/Gaazi/Photex-Decorative-Nastaliq@main/fonts/Photex-Decorative-Nastaliq.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-.post-body {
-      font-family: "Photex-Decorative-Nastaliq";
-}   
-
+/* Recommended RTL starter classes */
+.urdu-text,
+.rtl-text {
+  font-family: "Photex-Decorative-Nastaliq", "Mehr", "Noto Nastaliq Urdu", "Amiri", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.2;
+}
