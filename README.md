@@ -2,6 +2,9 @@
 
 ![npm](https://img.shields.io/badge/npm-photex--decorative--nastaliq-cb3837) ![Format](https://img.shields.io/badge/format-WOFF2-blue) ![Size](https://img.shields.io/badge/size-212%20KB-slate) ![RTL](https://img.shields.io/badge/script-Urdu%20%7C%20RTL-10b981)
 
+> **Live Interactive Preview:** Test all 14 Urdu, Arabic & Persian fonts live at **[https://gaazi.github.io/Urdu-Fonts/](https://gaazi.github.io/Urdu-Fonts/)**
+
+
 Lightweight (212 KB) decorative Urdu Nastaliq display web font and CDN-ready CSS stylesheet.
 
 > **Note:** Fixed case-sensitive GitHub fallback URL (`Photex-Decorative-Nastaliq.woff2`) and added `font-display: swap`.
